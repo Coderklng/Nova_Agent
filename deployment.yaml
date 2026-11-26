@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nova-deployment
+spec:
+  replicas: 1
+  selector:
+     matchLabels:
+        app: nova-agent
+  template:
+     metadata:
+      labels:
+        app: nova-agent
+     spec:
+      containers:
+        - name: coding-agent
+          image: app-coding-agent
+          imagePullPolicy: IfNotPresent
+          ports:
+           - containerPort: 8000   

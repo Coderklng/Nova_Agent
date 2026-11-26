@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic-ai[groq]
+groq
+fastmcp
+google-api-python-client
+pydantic-settings
+httpx
+python-dotenv
+duckduckgo_search
+python-pptx
+gradio-client>=1.0.0
+google-genai
+openai
+websockets>=13.0,<15.1
+edge-tts
+SpeechRecognition

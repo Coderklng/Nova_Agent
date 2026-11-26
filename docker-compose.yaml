@@ -1,0 +1,16 @@
+services:
+  coding-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: coding-agent-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      CODING_AGENT_ROOT: /app
+      ASSET_DOWNLOAD_PREFIX: /api/v1/agents/download
+    volumes:
+      - ./generated_assets:/app/generated_assets
+    restart: unless-stopped
